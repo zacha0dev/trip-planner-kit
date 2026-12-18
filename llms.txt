@@ -1,0 +1,22 @@
+# trip-planner-kit
+
+> Plan a road or camping trip with an AI agent: ideas that fit the group, rules checks (pets, closures),
+> weather along the route from free NWS data, and a shareable radar-style map.
+
+## Skills
+- [plan-trip](skills/plan-trip/SKILL.md): the full flow - ask, ideas, rules check, weather, plan, share
+- [trip-weather](skills/trip-weather/SKILL.md): forecasts, rain timing in 12-hour slices, map page
+
+## Templates
+- [Trip brief](templates/trip-brief.md)
+- [Itinerary](templates/itinerary.md)
+- [Packing: cold camping with dogs](templates/packing-cold-camping-dogs.md)
+- [Weather go / no-go](templates/weather-go-no-go.md)
+
+## Example
+- [Sample: a long weekend in the mountains with a dog](examples/sample-mountain-weekend.md)
+
+## Data
+- NWS forecast API: https://api.weather.gov (US only, no key, send a User-Agent)
+- NOAA WPC rain forecasts: https://www.wpc.ncep.noaa.gov/qpf/
+- Open-Meteo (days 7-16): https://open-meteo.com
